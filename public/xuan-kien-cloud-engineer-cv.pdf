@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >> endobj
+4 0 obj << /Length 1542 >> stream
+BT /F1 11 Tf 56 740 Td (NGUYEN XUAN KIEN - CLOUD ENGINEER) Tj ET
+BT /F1 11 Tf 56 720 Td (hello@xuankien.cloud  |  Ha Noi, Vietnam \(GMT+7\)) Tj ET
+BT /F1 11 Tf 56 700 Td () Tj ET
+BT /F1 11 Tf 56 680 Td (SUMMARY) Tj ET
+BT /F1 11 Tf 56 660 Td (Cloud Engineer focused on highly available, cost-optimized AWS) Tj ET
+BT /F1 11 Tf 56 640 Td (infrastructure provisioned entirely as code.) Tj ET
+BT /F1 11 Tf 56 620 Td () Tj ET
+BT /F1 11 Tf 56 600 Td (CORE SKILLS) Tj ET
+BT /F1 11 Tf 56 580 Td (AWS \(EC2, S3, Lambda, RDS, VPC, IAM, EKS, CloudFront, Route 53\)) Tj ET
+BT /F1 11 Tf 56 560 Td (Terraform, Ansible, Docker, Kubernetes, Helm, Argo CD) Tj ET
+BT /F1 11 Tf 56 540 Td (GitHub Actions, Jenkins, Prometheus, Grafana, Nginx, Linux) Tj ET
+BT /F1 11 Tf 56 520 Td (Python, Bash, PostgreSQL, MySQL, Redis) Tj ET
+BT /F1 11 Tf 56 500 Td () Tj ET
+BT /F1 11 Tf 56 480 Td (CERTIFICATION) Tj ET
+BT /F1 11 Tf 56 460 Td (AWS Solutions Architect Associate \(SAA-C03\) - in progress) Tj ET
+BT /F1 11 Tf 56 440 Td () Tj ET
+BT /F1 11 Tf 56 420 Td (SELECTED PROJECTS) Tj ET
+BT /F1 11 Tf 56 400 Td (- Highly Available Web Platform \(Terraform, Multi-AZ ALB/ASG/RDS\)) Tj ET
+BT /F1 11 Tf 56 380 Td (- GitOps Delivery Pipeline \(EKS, Argo CD, GitHub Actions\)) Tj ET
+BT /F1 11 Tf 56 360 Td (- Serverless Event ETL \(Lambda, SQS, S3, DynamoDB\)) Tj ET
+BT /F1 11 Tf 56 340 Td (- Cloud Cost Guardrails \(AWS Config, Cost Explorer, Slack\)) Tj ET
+BT /F1 11 Tf 56 320 Td () Tj ET
+BT /F1 11 Tf 56 300 Td (This is a placeholder CV generated for the portfolio demo.) Tj ET
+
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Courier >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001835 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1903
+%%EOF
