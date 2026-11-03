@@ -70,7 +70,7 @@ export function SiteNav() {
             </svg>
           </span>
           <span className="font-semibold">
-            XUAN KIEN
+            JAMES NGUYEN
             <span className="text-muted-foreground"> | </span>
             <span className="text-primary">CLOUD</span>
           </span>

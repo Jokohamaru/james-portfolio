@@ -7,7 +7,7 @@ const COMMAND = 'aws get-info'
 
 const OUTPUT = [
   '{',
-  '  "name": "Nguyen Xuan Kien",',
+  '  "name": "Nguyen Xuan Kien (James)",',
   '  "role": "Cloud Engineer",',
   '  "location": "Ha Noi, VN",',
   '  "focus": ["AWS", "Terraform", "Kubernetes"],',

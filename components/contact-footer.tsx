@@ -7,10 +7,10 @@ import { SectionHeading } from '@/components/section-heading'
 import { cn } from '@/lib/utils'
 
 const socials = [
-  { label: 'GitHub', href: 'https://github.com', slug: 'github/mono' },
-  { label: 'LinkedIn', href: 'https://linkedin.com', slug: 'linkedin/default' },
+  { label: 'GitHub', href: 'https://github.com/Jokohamaru', slug: 'github/mono' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/kien-nguyen-0b9393298/', slug: 'linkedin/default' },
   { label: 'X', href: 'https://x.com', slug: 'x/mono' },
-  { label: 'Email', href: 'mailto:hello@xuankien.cloud', slug: null },
+  { label: 'Email', href: 'mailto:jamesnguyenworkspace@gmail.com', slug: null },
 ]
 
 function MagneticLink({
@@ -207,10 +207,10 @@ export function ContactFooter() {
                 direct channels
               </p>
               <a
-                href="mailto:hello@xuankien.cloud"
+                href="mailto:jamesnguyenworkspace@gmail.com"
                 className="mt-3 block text-xl font-semibold tracking-tight transition-colors hover:text-primary sm:text-2xl"
               >
-                hello@xuankien.cloud
+                jamesnguyenworkspace@gmail.com
               </a>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
                 Open to Cloud / DevOps / SRE roles and freelance infrastructure

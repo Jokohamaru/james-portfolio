@@ -14,12 +14,12 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Xuan Kien | Cloud Engineer',
+  title: 'James Nguyen | Cloud Engineer',
   description:
     'Cloud Engineer building highly available, cost-optimized infrastructure on AWS with Terraform, Kubernetes and CI/CD automation.',
   generator: 'v0.app',
   openGraph: {
-    title: 'Xuan Kien | Cloud Engineer',
+    title: 'James Nguyen | Cloud Engineer',
     description:
       'Leveraging the power of the cloud — infrastructure as code, high availability, and cost optimization.',
     type: 'website',
