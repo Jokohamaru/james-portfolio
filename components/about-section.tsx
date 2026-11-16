@@ -176,60 +176,67 @@ export function AboutSection() {
               {certifications.map((cert) => (
                 <div
                   key={cert.code}
-                  className="group relative flex flex-col justify-between overflow-hidden rounded-xl border border-border bg-card/70 p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/50 hover:bg-card/90 hover:shadow-xl hover:shadow-primary/5 sm:p-7"
+                  className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-border bg-card/75 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:bg-card/95 hover:shadow-2xl hover:shadow-primary/10 sm:p-8"
                 >
-                  {/* Ambient subtle glow */}
+                  {/* Ambient top-center glow */}
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute -right-16 -top-16 size-48 rounded-full bg-primary/10 opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
+                    className="pointer-events-none absolute left-1/2 -top-20 size-64 -translate-x-1/2 rounded-full bg-primary/15 opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
                   />
 
                   <div>
-                    <div className="flex items-start justify-between gap-4">
-                      <div className="relative flex size-20 shrink-0 items-center justify-center sm:size-24">
-                        <div
-                          aria-hidden="true"
-                          className="absolute inset-1 rounded-full bg-primary/15 blur-lg transition-transform duration-300 group-hover:scale-125"
-                        />
-                        <Image
-                          src={cert.badgeImage}
-                          alt={`${cert.name} Badge`}
-                          width={96}
-                          height={96}
-                          className="relative size-full object-contain drop-shadow-[0_4px_20px_rgba(255,153,0,0.2)] transition-transform duration-300 group-hover:scale-105"
-                        />
-                      </div>
-
-                      <div className="flex flex-col items-end gap-1.5 text-right">
+                    {/* Header: Status & Code */}
+                    <div className="flex items-center justify-between border-b border-border/60 pb-4">
+                      <span className="font-mono text-[10px] tracking-widest text-primary uppercase">
+                        {cert.level} Level
+                      </span>
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-[11px] text-muted-foreground">
+                          {cert.code}
+                        </span>
                         <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[10px] font-medium tracking-wider text-emerald-400 uppercase">
                           <span className="size-1.5 rounded-full bg-emerald-400" />
                           verified
                         </span>
-                        <span className="font-mono text-[11px] text-muted-foreground">
-                          {cert.code}
-                        </span>
                       </div>
                     </div>
 
-                    <div className="mt-5">
-                      <span className="font-mono text-[10px] tracking-widest text-primary uppercase">
-                        {cert.level} Level
-                      </span>
-                      <h4 className="mt-1 text-lg font-semibold tracking-tight text-foreground sm:text-xl">
+                    {/* Centered Large Badge Showcase */}
+                    <div className="relative my-7 flex flex-col items-center justify-center">
+                      <div
+                        aria-hidden="true"
+                        className="absolute size-44 rounded-full bg-primary/20 blur-2xl transition-all duration-500 group-hover:scale-125 group-hover:bg-primary/30"
+                      />
+                      <div className="relative size-40 sm:size-48">
+                        <Image
+                          src={cert.badgeImage}
+                          alt={`${cert.name} Badge`}
+                          width={192}
+                          height={192}
+                          priority
+                          className="relative size-full object-contain drop-shadow-[0_10px_30px_rgba(255,153,0,0.35)] transition-transform duration-500 ease-out group-hover:scale-110"
+                        />
+                      </div>
+                    </div>
+
+                    {/* Title & Description */}
+                    <div className="text-center sm:text-left">
+                      <h4 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
                         {cert.name}
                       </h4>
-                      <p className="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                      <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground sm:text-sm">
                         {cert.summary}
                       </p>
                     </div>
                   </div>
 
-                  <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
+                  {/* Footer: Skills & Credly Link */}
+                  <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
                     <div className="flex flex-wrap gap-1.5">
                       {cert.skills.map((skill) => (
                         <span
                           key={skill}
-                          className="rounded-sm border border-border/80 bg-muted/40 px-2 py-0.5 font-mono text-[10px] text-muted-foreground"
+                          className="rounded-md border border-border/80 bg-muted/50 px-2.5 py-1 font-mono text-[11px] text-muted-foreground transition-colors group-hover:border-primary/30 group-hover:text-foreground"
                         >
                           {skill}
                         </span>
@@ -240,10 +247,10 @@ export function AboutSection() {
                       href={cert.verifyUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-mono text-[11px] text-muted-foreground transition-colors hover:text-primary"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-primary/30 bg-primary/10 px-3 py-1.5 font-mono text-xs font-medium text-primary transition-all duration-200 hover:border-primary hover:bg-primary hover:text-primary-foreground"
                     >
-                      <span>credly</span>
-                      <ExternalLink className="size-3" />
+                      <span>verify on credly</span>
+                      <ExternalLink className="size-3.5" />
                     </a>
                   </div>
                 </div>
